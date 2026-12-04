@@ -1,5 +1,5 @@
 {% set name = "arelle-release" %}
-{% set version = "2.47.6" %}
+{% set version = "2.48.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 570f87577d76805c7beb65a313c044c6b2dd950419bec0039a7341bdc0c73546
+  sha256: 520a1aa7a3ae014e50bd486f4a9812269437edf2179143bb6a4201e62bed4841
 
 build:
   noarch: python
